@@ -1,0 +1,18 @@
+# Security headers for Netlify (Cloudflare Pages reads this file too).
+# Vercel: use the equivalent "headers" block in vercel.json (see README.md).
+# GitHub Pages cannot set custom headers; this file is simply ignored there.
+#
+# The script-src hash matches the small inline theme script in index.html.
+# If you edit that script, recompute the hash (README.md shows how).
+# If you configure a form service, add its origin to connect-src
+# (e.g. connect-src 'self' https://formspree.io).
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-fXveFckLyXJQMH/bi4LjGTAASLx1mC5Ny30Z7Adi/hw='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: DENY
+
+/assets/*
+  Cache-Control: public, max-age=604800

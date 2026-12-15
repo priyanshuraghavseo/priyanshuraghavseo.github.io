@@ -1,0 +1,6 @@
+# robots.txt — allow all crawlers.
+# Replace https://www.example.com with your production domain before publishing.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml
