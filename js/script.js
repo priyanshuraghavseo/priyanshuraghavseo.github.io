@@ -577,7 +577,7 @@
     }
   }
 
-   (function () {
+  function initKeywords() {
         var dlg = document.getElementById('kw-dialog');
         var openBtn = document.getElementById('kw-open');
         var closeBtn = document.getElementById('kw-close');
@@ -623,7 +623,7 @@
           openBtn.focus();
         });
         search.addEventListener('input', apply);
-      })();
+      }
   /* ---- Dashboard (illustrative demo data) ------------------------------- */
   function initDashboard() {
     const dash = $('[data-dashboard]');

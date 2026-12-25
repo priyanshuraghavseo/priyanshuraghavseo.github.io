@@ -1457,26 +1457,130 @@ abbr[title] { text-decoration: none; cursor: help; }
 
 :root.dialog-open { overflow: hidden; }
 
-/* ===== AEO & GEO + FAQ additions: append to the end of css/style.css ===== */
-.aeo__subhead{margin:2rem 0 .75rem;font-size:1.25rem}
-.aeo__note{max-width:70ch;margin:0 0 1.25rem;opacity:.85}
-.aeo-split{display:grid;gap:1.5rem 3rem;margin-top:1rem}
-@media (min-width:800px){.aeo-split{grid-template-columns:1fr 1fr}}
-.aeo-split .aeo__subhead{margin-top:1rem}
-.aeo-split p{max-width:65ch}
-.aeo-steps{margin:0;padding-left:1.25rem;display:grid;gap:.75rem;max-width:65ch}
-.aeo-takeaways{margin:0;padding-left:1.25rem;display:grid;gap:.5rem;max-width:70ch}
-.aeo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.25rem}
-.aeo-gallery .evidence{margin:0}
-.faq__list{max-width:820px;display:grid;gap:.75rem}
-.faq__item{border:1px solid color-mix(in srgb,currentColor 16%,transparent);border-radius:12px;overflow:hidden}
-.faq__q{cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.25rem;font-weight:600;position:relative}
-.faq__q::-webkit-details-marker{display:none}
-.faq__q::after{content:"+";position:absolute;right:1.25rem;top:50%;transform:translateY(-50%);font-size:1.4rem;line-height:1;transition:transform .2s ease}
-.faq__item[open] .faq__q::after{transform:translateY(-50%) rotate(45deg)}
-.faq__q:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
-.faq__a{margin:0;padding:0 1.25rem 1.25rem;max-width:70ch}
-@media (prefers-reduced-motion:reduce){.faq__q::after{transition:none}}
+/* ===== AEO & GEO + FAQ additions ===== */
+
+.aeo__subhead {
+  margin: 2rem 0 .75rem;
+  font-size: 1.25rem;
+}
+
+.aeo__note {
+  max-width: 70ch;
+  margin: 0 0 1.25rem;
+  opacity: .85;
+}
+
+/* AEO split layout */
+.aeo-split {
+  display: grid;
+  gap: 1.5rem 3rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 800px) {
+  .aeo-split {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.aeo-split .aeo__subhead {
+  margin-top: 1rem;
+}
+
+.aeo-split p {
+  max-width: 65ch;
+}
+
+/* AEO lists */
+.aeo-steps {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: .75rem;
+  max-width: 65ch;
+}
+
+.aeo-takeaways {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: .5rem;
+  max-width: 70ch;
+}
+
+/* Shared AEO and GEO screenshot gallery */
+.aeo-gallery {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 22rem), 1fr)
+  );
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.aeo-gallery .evidence {
+  margin: 0;
+  min-width: 0;
+}
+
+/* FAQ */
+.faq__list {
+  max-width: 820px;
+  display: grid;
+  gap: .75rem;
+}
+
+.faq__item {
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.faq__q {
+  cursor: pointer;
+  list-style: none;
+  padding: 1rem 3rem 1rem 1.25rem;
+  font-weight: 600;
+  position: relative;
+}
+
+.faq__q::-webkit-details-marker {
+  display: none;
+}
+
+.faq__q::after {
+  content: "+";
+  position: absolute;
+  right: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.4rem;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.faq__item[open] .faq__q::after {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.faq__q:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+.faq__a {
+  margin: 0;
+  padding: 0 1.25rem 1.25rem;
+  max-width: 70ch;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .faq__q::after {
+    transition: none;
+  }
+}
 
 /* 11 — Experience timeline ------------------------------------------------- */
 .experience__grid { display: grid; gap: 0.5rem; }
