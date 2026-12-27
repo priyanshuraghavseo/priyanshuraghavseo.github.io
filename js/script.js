@@ -8,9 +8,9 @@
 
   /* ---- Configuration ---------------------------------------------------- */
   const CONFIG = {
-    formEndpoint: '',
-    demoSeed: 20261023,
-  };
+  formEndpoint: 'https://formspree.io/f/mbgyqqny',
+  demoSeed: 20261023,
+};
 
   /* ---- Helpers ---------------------------------------------------------- */
   const root = document.documentElement;
